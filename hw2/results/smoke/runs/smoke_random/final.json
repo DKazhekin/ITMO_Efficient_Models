@@ -1,0 +1,50 @@
+{
+  "config": {
+    "run_id": "smoke_random",
+    "subset": "random",
+    "keep": 2000,
+    "score_file": null,
+    "subset_seed": 0,
+    "steps": 50,
+    "schedule_steps": null,
+    "decay_fracs": [
+      0.3,
+      0.6,
+      0.8
+    ],
+    "decay_factor": 0.2,
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "batch_size": 128,
+    "eval_every": 50,
+    "model_seed": 42,
+    "data_seed": 4242,
+    "score_steps": [],
+    "save_steps": []
+  },
+  "subset_size": 2000,
+  "class_counts": [
+    213,
+    201,
+    194,
+    230,
+    173,
+    223,
+    199,
+    188,
+    190,
+    189
+  ],
+  "decay_boundaries": [
+    15,
+    30,
+    40
+  ],
+  "final_test_loss": 2.44441328125,
+  "final_test_acc": 0.1492,
+  "elapsed_s": 7.150619708932936,
+  "train_img_per_s": 895.0273207795931,
+  "device": "mps:0",
+  "amp": false
+}

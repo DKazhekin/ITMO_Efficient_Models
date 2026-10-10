@@ -1,0 +1,50 @@
+{
+  "config": {
+    "run_id": "short_input_norm_p50",
+    "subset": "max",
+    "keep": 25000,
+    "score_file": "results/scores/input_norm.npy",
+    "subset_seed": 0,
+    "steps": 11700,
+    "schedule_steps": null,
+    "decay_fracs": [
+      0.3,
+      0.6,
+      0.8
+    ],
+    "decay_factor": 0.2,
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "batch_size": 128,
+    "eval_every": 390,
+    "model_seed": 1697010,
+    "data_seed": 1701210,
+    "score_steps": [],
+    "save_steps": []
+  },
+  "subset_size": 25000,
+  "class_counts": [
+    2807,
+    3318,
+    1746,
+    2716,
+    1358,
+    2572,
+    1770,
+    2355,
+    2725,
+    3633
+  ],
+  "decay_boundaries": [
+    3510,
+    7020,
+    9360
+  ],
+  "final_test_loss": 0.42708291015625,
+  "final_test_acc": 0.8868,
+  "elapsed_s": 1199.4375768341124,
+  "train_img_per_s": 1248.5851943649125,
+  "device": "mps:0",
+  "amp": false
+}

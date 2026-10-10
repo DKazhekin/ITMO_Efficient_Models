@@ -1,0 +1,53 @@
+{
+  "config": {
+    "run_id": "smoke_full",
+    "subset": "full",
+    "keep": null,
+    "score_file": null,
+    "subset_seed": 0,
+    "steps": 200,
+    "schedule_steps": null,
+    "decay_fracs": [
+      0.3,
+      0.6,
+      0.8
+    ],
+    "decay_factor": 0.2,
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "batch_size": 128,
+    "eval_every": 100,
+    "model_seed": 42,
+    "data_seed": 4242,
+    "score_steps": [
+      100,
+      200
+    ],
+    "save_steps": []
+  },
+  "subset_size": 50000,
+  "class_counts": [
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000
+  ],
+  "decay_boundaries": [
+    60,
+    120,
+    160
+  ],
+  "final_test_loss": 1.999987890625,
+  "final_test_acc": 0.2552,
+  "elapsed_s": 46.04706654231995,
+  "train_img_per_s": 555.9528960758466,
+  "device": "mps:0",
+  "amp": false
+}

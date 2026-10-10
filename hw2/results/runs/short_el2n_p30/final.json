@@ -1,0 +1,50 @@
+{
+  "config": {
+    "run_id": "short_el2n_p30",
+    "subset": "max",
+    "keep": 35000,
+    "score_file": "results/scores/el2n_mean_step7800.npy",
+    "subset_seed": 0,
+    "steps": 11700,
+    "schedule_steps": null,
+    "decay_fracs": [
+      0.3,
+      0.6,
+      0.8
+    ],
+    "decay_factor": 0.2,
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "batch_size": 128,
+    "eval_every": 390,
+    "model_seed": 1697010,
+    "data_seed": 1701210,
+    "score_steps": [],
+    "save_steps": []
+  },
+  "subset_size": 35000,
+  "class_counts": [
+    4341,
+    2966,
+    3923,
+    4529,
+    4291,
+    4275,
+    3334,
+    2896,
+    2006,
+    2439
+  ],
+  "decay_boundaries": [
+    3510,
+    7020,
+    9360
+  ],
+  "final_test_loss": 0.2496396240234375,
+  "final_test_acc": 0.9304,
+  "elapsed_s": 1184.3323184167966,
+  "train_img_per_s": 1264.5099493712848,
+  "device": "mps:0",
+  "amp": false
+}

@@ -1,0 +1,50 @@
+{
+  "config": {
+    "run_id": "smoke_max",
+    "subset": "max",
+    "keep": 2000,
+    "score_file": "results/smoke/scores/el2n_smoke_full_step200.npy",
+    "subset_seed": 0,
+    "steps": 50,
+    "schedule_steps": null,
+    "decay_fracs": [
+      0.3,
+      0.6,
+      0.8
+    ],
+    "decay_factor": 0.2,
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "batch_size": 128,
+    "eval_every": 50,
+    "model_seed": 42,
+    "data_seed": 4242,
+    "score_steps": [],
+    "save_steps": []
+  },
+  "subset_size": 2000,
+  "class_counts": [
+    270,
+    139,
+    359,
+    159,
+    293,
+    142,
+    147,
+    154,
+    167,
+    170
+  ],
+  "decay_boundaries": [
+    15,
+    30,
+    40
+  ],
+  "final_test_loss": 2.465736328125,
+  "final_test_acc": 0.0498,
+  "elapsed_s": 7.091914541088045,
+  "train_img_per_s": 902.4361423027116,
+  "device": "mps:0",
+  "amp": false
+}

@@ -1,0 +1,29 @@
+=== stage scores ===
+--- score_r0: start
+[score_r0] start: subset=full n=50000 steps=7800 decays at [23400, 46800, 62400] device=mps:0
+[score_r0] step 390/7800 lr 0.1 train_acc 0.2970 test_acc 0.4336 elapsed 0.7m eta 12.9m
+[score_r0] step 780/7800 lr 0.1 train_acc 0.4851 test_acc 0.5689 elapsed 1.5m eta 13.8m
+[score_r0] step 1170/7800 lr 0.1 train_acc 0.5967 test_acc 0.6140 elapsed 2.2m eta 12.5m
+[score_r0] step 1560/7800 lr 0.1 train_acc 0.6623 test_acc 0.7022 elapsed 2.9m eta 11.5m
+[score_r0] step 1950/7800 lr 0.1 train_acc 0.7088 test_acc 0.7415 elapsed 3.6m eta 10.7m
+[score_r0] step 2340/7800 lr 0.1 train_acc 0.7470 test_acc 0.7601 elapsed 4.4m eta 10.3m
+[score_r0] step 2730/7800 lr 0.1 train_acc 0.7778 test_acc 0.7119 elapsed 5.1m eta 9.4m
+[score_r0] step 3120/7800 lr 0.1 train_acc 0.8012 test_acc 0.8106 elapsed 5.8m eta 8.6m
+[score_r0] step 3510/7800 lr 0.1 train_acc 0.8135 test_acc 0.8195 elapsed 6.4m eta 7.9m
+[score_r0] step 3900/7800 lr 0.1 train_acc 0.8246 test_acc 0.8318 elapsed 7.1m eta 7.1m
+[score_r0] step 4290/7800 lr 0.1 train_acc 0.8311 test_acc 0.7989 elapsed 7.9m eta 6.5m
+[score_r0] step 4680/7800 lr 0.1 train_acc 0.8393 test_acc 0.7684 elapsed 8.6m eta 5.7m
+[score_r0] step 5070/7800 lr 0.1 train_acc 0.8460 test_acc 0.7898 elapsed 9.3m eta 5.0m
+[score_r0] step 5460/7800 lr 0.1 train_acc 0.8471 test_acc 0.7846 elapsed 9.9m eta 4.3m
+[score_r0] step 5850/7800 lr 0.1 train_acc 0.8511 test_acc 0.8065 elapsed 10.6m eta 3.5m
+[score_r0] step 6240/7800 lr 0.1 train_acc 0.8561 test_acc 0.8157 elapsed 11.3m eta 2.8m
+[score_r0] step 6630/7800 lr 0.1 train_acc 0.8616 test_acc 0.8120 elapsed 11.9m eta 2.1m
+[score_r0] step 7020/7800 lr 0.1 train_acc 0.8627 test_acc 0.8210 elapsed 12.6m eta 1.4m
+[score_r0] step 7410/7800 lr 0.1 train_acc 0.8640 test_acc 0.8564 elapsed 13.3m eta 0.7m
+[score_r0] step 7800/7800 lr 0.1 train_acc 0.8667 test_acc 0.8362 elapsed 13.9m eta 0.0m
+[score_r0] done: test_acc 0.8362 in 14.1m
+--- score_r1: start
+[score_r1] start: subset=full n=50000 steps=7800 decays at [23400, 46800, 62400] device=mps:0
+[score_r1] step 390/7800 lr 0.1 train_acc 0.3736 test_acc 0.4998 elapsed 0.7m eta 12.6m
+[score_r1] step 780/7800 lr 0.1 train_acc 0.5651 test_acc 0.6057 elapsed 1.5m eta 13.5m
+[score_r1] step 1170/7800 lr 0.1 train_acc 0.6613 test_acc 0.6791 elapsed 2.2m eta 12.3m

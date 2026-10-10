@@ -1,0 +1,57 @@
+{
+  "config": {
+    "run_id": "score_r0",
+    "subset": "full",
+    "keep": null,
+    "score_file": null,
+    "subset_seed": 0,
+    "steps": 7800,
+    "schedule_steps": 78000,
+    "decay_fracs": [
+      0.3,
+      0.6,
+      0.8
+    ],
+    "decay_factor": 0.2,
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "batch_size": 128,
+    "eval_every": 390,
+    "model_seed": 42,
+    "data_seed": 4242,
+    "score_steps": [
+      390,
+      1950,
+      3900,
+      7800
+    ],
+    "save_steps": [
+      7800
+    ]
+  },
+  "subset_size": 50000,
+  "class_counts": [
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000
+  ],
+  "decay_boundaries": [
+    23400,
+    46800,
+    62400
+  ],
+  "final_test_loss": 0.4883765625,
+  "final_test_acc": 0.8362,
+  "elapsed_s": 846.8112178333104,
+  "train_img_per_s": 1179.0113061498541,
+  "device": "mps:0",
+  "amp": false
+}

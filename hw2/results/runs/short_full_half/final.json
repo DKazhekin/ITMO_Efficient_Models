@@ -1,0 +1,50 @@
+{
+  "config": {
+    "run_id": "short_full_half",
+    "subset": "full",
+    "keep": null,
+    "score_file": null,
+    "subset_seed": 0,
+    "steps": 5850,
+    "schedule_steps": null,
+    "decay_fracs": [
+      0.3,
+      0.6,
+      0.8
+    ],
+    "decay_factor": 0.2,
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "batch_size": 128,
+    "eval_every": 390,
+    "model_seed": 1697010,
+    "data_seed": 1701210,
+    "score_steps": [],
+    "save_steps": []
+  },
+  "subset_size": 50000,
+  "class_counts": [
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000
+  ],
+  "decay_boundaries": [
+    1755,
+    3510,
+    4680
+  ],
+  "final_test_loss": 0.326740576171875,
+  "final_test_acc": 0.89,
+  "elapsed_s": 599.2860639998689,
+  "train_img_per_s": 1249.4867559612796,
+  "device": "mps:0",
+  "amp": false
+}

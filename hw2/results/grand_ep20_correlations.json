@@ -1,0 +1,12 @@
+{
+  "rho_grand_ep20_vs_el2n_ep20_mean4": 0.9880075256182906,
+  "rho_grand_ep20_vs_el2n_ep20_same_run": [
+    0.9938503399086005,
+    0.9932876010855974,
+    0.9936501808834961,
+    0.994713016001122
+  ],
+  "top50_overlap_grand_ep20_vs_el2n_ep20": 0.97044,
+  "rho_grand_ep20_vs_grand_init": -0.06394379095975511,
+  "rho_grand_ep20_vs_input_norm": -0.06245449743234219
+}

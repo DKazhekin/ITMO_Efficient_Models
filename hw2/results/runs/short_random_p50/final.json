@@ -1,0 +1,50 @@
+{
+  "config": {
+    "run_id": "short_random_p50",
+    "subset": "random",
+    "keep": 25000,
+    "score_file": null,
+    "subset_seed": 0,
+    "steps": 11700,
+    "schedule_steps": null,
+    "decay_fracs": [
+      0.3,
+      0.6,
+      0.8
+    ],
+    "decay_factor": 0.2,
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "batch_size": 128,
+    "eval_every": 390,
+    "model_seed": 1697010,
+    "data_seed": 1701210,
+    "score_steps": [],
+    "save_steps": []
+  },
+  "subset_size": 25000,
+  "class_counts": [
+    2506,
+    2493,
+    2495,
+    2477,
+    2486,
+    2490,
+    2492,
+    2491,
+    2466,
+    2604
+  ],
+  "decay_boundaries": [
+    3510,
+    7020,
+    9360
+  ],
+  "final_test_loss": 0.3576297119140625,
+  "final_test_acc": 0.9051,
+  "elapsed_s": 1184.9727317076176,
+  "train_img_per_s": 1263.8265505416884,
+  "device": "mps:0",
+  "amp": false
+}

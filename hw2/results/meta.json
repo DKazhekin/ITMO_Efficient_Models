@@ -1,0 +1,183 @@
+[
+  {
+    "started": "2026-10-10 00:25:50 +0300",
+    "stages": [
+      "scores"
+    ],
+    "device": "mps",
+    "hardware": "Apple M4 Pro",
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "python": "3.12.13",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "git_commit": "f4131bfedc03afb853da283317a98d2ed2edd50d"
+  },
+  {
+    "started": "2026-10-10 00:43:00 +0300",
+    "stages": [
+      "scores"
+    ],
+    "device": "mps",
+    "hardware": "Apple M4 Pro",
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "python": "3.12.13",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "git_commit": "f4131bfedc03afb853da283317a98d2ed2edd50d",
+    "source_sha256": {
+      "analysis.py": "c1d2c317210f2cad",
+      "data.py": "c2b3cbc683164c5c",
+      "models.py": "84ca09f2a282ea16",
+      "run_experiments.py": "ab71a0c43e0124d9",
+      "scores.py": "90d0688ccb159f5d",
+      "train.py": "3019a0377ed7cd9d"
+    }
+  },
+  {
+    "started": "2026-10-10 01:24:52 +0300",
+    "stages": [
+      "short_base"
+    ],
+    "device": "mps",
+    "hardware": "Apple M4 Pro",
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "python": "3.12.13",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "git_commit": "f4131bfedc03afb853da283317a98d2ed2edd50d",
+    "source_sha256": {
+      "analysis.py": "c1d2c317210f2cad",
+      "data.py": "c2b3cbc683164c5c",
+      "models.py": "84ca09f2a282ea16",
+      "run_experiments.py": "ab71a0c43e0124d9",
+      "scores.py": "90d0688ccb159f5d",
+      "train.py": "3019a0377ed7cd9d"
+    }
+  },
+  {
+    "started": "2026-10-10 02:24:09 +0300",
+    "stages": [
+      "main"
+    ],
+    "device": "mps",
+    "hardware": "Apple M4 Pro",
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "python": "3.12.13",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "git_commit": "f4131bfedc03afb853da283317a98d2ed2edd50d",
+    "source_sha256": {
+      "analysis.py": "c1d2c317210f2cad",
+      "data.py": "c2b3cbc683164c5c",
+      "models.py": "84ca09f2a282ea16",
+      "run_experiments.py": "ab71a0c43e0124d9",
+      "scores.py": "90d0688ccb159f5d",
+      "train.py": "3019a0377ed7cd9d"
+    }
+  },
+  {
+    "started": "2026-10-10 08:59:07 +0300",
+    "stages": [
+      "curve"
+    ],
+    "device": "mps",
+    "hardware": "Apple M4 Pro",
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "python": "3.12.13",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "git_commit": "f4131bfedc03afb853da283317a98d2ed2edd50d",
+    "source_sha256": {
+      "analysis.py": "c1d2c317210f2cad",
+      "data.py": "c2b3cbc683164c5c",
+      "models.py": "84ca09f2a282ea16",
+      "run_experiments.py": "ab71a0c43e0124d9",
+      "scores.py": "90d0688ccb159f5d",
+      "train.py": "3019a0377ed7cd9d"
+    }
+  },
+  {
+    "started": "2026-10-10 10:18:08 +0300",
+    "stages": [
+      "kirsch"
+    ],
+    "device": "mps",
+    "hardware": "Apple M4 Pro",
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "python": "3.12.13",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "git_commit": "f4131bfedc03afb853da283317a98d2ed2edd50d",
+    "source_sha256": {
+      "analysis.py": "e9c5bea337a068f7",
+      "data.py": "c2b3cbc683164c5c",
+      "models.py": "84ca09f2a282ea16",
+      "run_experiments.py": "ab71a0c43e0124d9",
+      "scores.py": "90d0688ccb159f5d",
+      "train.py": "3019a0377ed7cd9d"
+    }
+  },
+  {
+    "started": "2026-10-10 11:17:03 +0300",
+    "stages": [
+      "compute"
+    ],
+    "device": "mps",
+    "hardware": "Apple M4 Pro",
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "python": "3.12.13",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "git_commit": "f4131bfedc03afb853da283317a98d2ed2edd50d",
+    "source_sha256": {
+      "analysis.py": "7aaf79744f49b26c",
+      "data.py": "c2b3cbc683164c5c",
+      "models.py": "84ca09f2a282ea16",
+      "run_experiments.py": "ab71a0c43e0124d9",
+      "scores.py": "90d0688ccb159f5d",
+      "train.py": "3019a0377ed7cd9d"
+    }
+  },
+  {
+    "started": "2026-10-10 11:37:54 +0300",
+    "stages": [
+      "compute"
+    ],
+    "device": "mps",
+    "hardware": "Apple M4 Pro",
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "python": "3.12.13",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "git_commit": "f4131bfedc03afb853da283317a98d2ed2edd50d",
+    "source_sha256": {
+      "analysis.py": "0d89549ccb5c6567",
+      "data.py": "c2b3cbc683164c5c",
+      "models.py": "84ca09f2a282ea16",
+      "run_experiments.py": "fda7635d1f481bd5",
+      "scores.py": "90d0688ccb159f5d",
+      "train.py": "3019a0377ed7cd9d"
+    }
+  },
+  {
+    "started": "2026-10-10 11:47:55 +0300",
+    "stages": [
+      "grand_ep20"
+    ],
+    "device": "mps",
+    "hardware": "Apple M4 Pro",
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "python": "3.12.13",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "git_commit": "f4131bfedc03afb853da283317a98d2ed2edd50d",
+    "source_sha256": {
+      "analysis.py": "0d89549ccb5c6567",
+      "data.py": "c2b3cbc683164c5c",
+      "models.py": "84ca09f2a282ea16",
+      "run_experiments.py": "fda7635d1f481bd5",
+      "scores.py": "90d0688ccb159f5d",
+      "train.py": "3019a0377ed7cd9d"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+=== stage compute ===
+--- short_el2n_p50_half: done, skipping
+--- short_random_p50_half: done, skipping
+--- short_full_half: start
+[short_full_half] start: subset=full n=50000 steps=5850 decays at [1755, 3510, 4680] device=mps:0
+[short_full_half] step 390/5850 lr 0.1 train_acc 0.3346 test_acc 0.4782 elapsed 0.7m eta 9.5m
+[short_full_half] step 780/5850 lr 0.1 train_acc 0.5442 test_acc 0.5708 elapsed 1.4m eta 8.8m
+[short_full_half] step 1170/5850 lr 0.1 train_acc 0.6490 test_acc 0.6720 elapsed 2.0m eta 8.1m
+[short_full_half] step 1560/5850 lr 0.1 train_acc 0.7076 test_acc 0.7207 elapsed 2.7m eta 7.4m
+[short_full_half] step 1950/5850 lr 0.02 train_acc 0.7732 test_acc 0.8235 elapsed 3.4m eta 6.7m
+[short_full_half] step 2340/5850 lr 0.02 train_acc 0.8245 test_acc 0.8318 elapsed 4.0m eta 6.0m
+[short_full_half] step 2730/5850 lr 0.02 train_acc 0.8402 test_acc 0.8344 elapsed 4.7m eta 5.4m
+[short_full_half] step 3120/5850 lr 0.02 train_acc 0.8492 test_acc 0.8502 elapsed 5.4m eta 4.7m
+[short_full_half] step 3510/5850 lr 0.02 train_acc 0.8613 test_acc 0.8561 elapsed 6.0m eta 4.0m
+[short_full_half] step 3900/5850 lr 0.004 train_acc 0.8896 test_acc 0.8796 elapsed 6.7m eta 3.3m
+[short_full_half] step 4290/5850 lr 0.004 train_acc 0.9004 test_acc 0.8809 elapsed 7.3m eta 2.7m
+[short_full_half] step 4680/5850 lr 0.004 train_acc 0.9068 test_acc 0.8805 elapsed 8.0m eta 2.0m
+[short_full_half] step 5070/5850 lr 0.0008 train_acc 0.9144 test_acc 0.8890 elapsed 8.7m eta 1.3m
+[short_full_half] step 5460/5850 lr 0.0008 train_acc 0.9169 test_acc 0.8886 elapsed 9.3m eta 0.7m
+[short_full_half] step 5850/5850 lr 0.0008 train_acc 0.9186 test_acc 0.8900 elapsed 10.0m eta 0.0m
+[short_full_half] done: test_acc 0.8900 in 10.0m
+=== stage compute finished ===
+=== stage grand_ep20 ===
+--- grand_ep20: start
+[grand_step7800] run 0: 4.9m
+[grand_step7800] run 1: 4.9m
+[grand_step7800] run 2: 5.0m
+[grand_step7800] run 3: 5.0m
+=== stage grand_ep20 finished ===
+QUEUE DONE
